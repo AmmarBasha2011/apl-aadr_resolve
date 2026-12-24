@@ -1,0 +1,20 @@
+{
+  "name": "aadr_resolve",
+  "package": "aadr-resolve",
+  "version": "1.0.0",
+  "title": "مكتبة aadr_resolve للغة APL",
+  "description": "مكتبة aadr_resolve للغة APL. كلمات عربية للغة APL تلف حزمة aadr_resolve.",
+  "entry": "aadr_resolve_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aadr-resolve"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aadr_resolve"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aadr_resolve"
+}
