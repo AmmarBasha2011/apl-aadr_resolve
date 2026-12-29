@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة aadr_resolve للغة APL
 
 مكتبة aadr_resolve للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aadr_resolve`.
